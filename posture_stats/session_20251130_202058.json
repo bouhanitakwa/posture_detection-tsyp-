@@ -1,0 +1,15 @@
+{
+    "session_start": "2025-11-30 20:20:38",
+    "session_end": "2025-11-30 20:20:58",
+    "session_duration_minutes": 0.33806781666666663,
+    "good_posture_percentage": 72.09302325581395,
+    "bad_posture_percentage": 27.906976744186053,
+    "posture_threshold": 10,
+    "reference_angles": {
+        "front_view": {
+            "left": 100.77309950023982,
+            "right": 90.08899498927423,
+            "back": 163.03759909688566
+        }
+    }
+}
